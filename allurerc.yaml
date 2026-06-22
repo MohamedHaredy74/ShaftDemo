@@ -1,0 +1,17 @@
+name: "SHAFT-powered test report"
+output: "D:/automation Projects/shaft-web-testng/target/allure-report"
+historyPath: "D:/automation Projects/shaft-web-testng/target/history.jsonl"
+appendHistory: true
+
+plugins:
+  awesome:
+    options:
+      reportName: "SHAFT-powered test report"
+      singleFile: true
+      logo: "https://github.com/ShaftHQ/SHAFT_ENGINE/blob/main/shaft-engine/src/main/resources/images/shaft.png?raw=true"
+      reportLanguage: "en"
+      open: false
+      groupBy:
+        - parentSuite
+        - suite
+        - subSuite
